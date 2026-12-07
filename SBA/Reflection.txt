@@ -1,0 +1,8 @@
+Overall, using AI to draft the Engineering Planning Tool Quick Start Guide was definitely a net positive because it gave me a solid structure right away, 
+though it still needed my hands-on review to fit how our engineering team actually operates. 
+Since the AI didn't know our internal naming conventions or scheduling details, 
+I stepped in to change "Work Type" to "Work Order Type" to match our existing software, 
+add Predictive and Condition-Based maintenance options, include an Equipment Description search, 
+add a spot for techs to attach files, and let managers split up hours individually—like giving a tech lead two hours while supporting techs only need thirty minutes. 
+Having human oversight was critical so managers get accurate data to assign work efficiently, and even with those edits, 
+AI still saved me about 20 to 25 minutes compared to writing the whole guide from scratch.

@@ -1,0 +1,7 @@
+These are the changes I would make on the Step-by-Step Instructions
+1.Select Work Type would be replaced with Work Order Type since that is the naming convention across all software that is used by the engineering team. I would also add other maintenance like Predictive and Condidtion based.
+2. In Assign Equipment I would add Equipment Description search option too.
+3. Task Details will also need to have an option for the techs to add a file or any form of attachment
+4. Estimate Work Duration looks good
+5. Define Technician Headcount should also have an option to individually separate the time for the number of techs. for example, if 3 techs are required but the tech lead requires 2 hours of work where as the other 2 techs is only needed for half hour then there should be an option for that too
+Each of these changes will provide more accurate data for the managers to assign the work in an efficient manner to the techs 
