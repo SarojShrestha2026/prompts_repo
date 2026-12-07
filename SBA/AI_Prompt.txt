@@ -1,1 +1,6 @@
-Recently my company introduced a Planning tool for engineering where they can plan what kind of work is needed for the Techs, The equipment that the techs will be working on, The Task details of the work, how long the work is going to take and how many techs are required for each task plan.
+Recently my company introduced a Planning tool for engineering, 
+where they can plan what kind of work is needed for the Techs,
+The equipment that the techs will be working on, 
+The Task details of the work, 
+how long the work is going to take 
+and how many techs are required for each task plan.
