@@ -1,0 +1,30 @@
+Quick Start Guide: Creating a Maintenance Task Plan
+
+Introduction
+Welcome to the new Engineering Planning Tool! This guide will walk you through the simple process of building an accurate, standardized task plan so field technicians have everything they need before starting their shift.
+
+Step-by-Step Instructions
+
+Select Work Type: Open the Create New Plan dashboard and choose the appropriate work category from the dropdown menu (e.g., Preventive Maintenance, Troubleshooting, or Corrective Repair).
+
+Assign Equipment / Asset ID: Enter the exact Equipment Name or Asset ID in the search bar. Verify that the asset location matches the assigned work zone.
+
+Enter Task Details & Requirements: Write clear, actionable instructions for the technician. List all required tools, replacement parts, and mandatory PPE or safety precautions.
+
+Estimate Work Duration: Input the expected completion time in hours and minutes based on standard maintenance benchmarks.
+
+Define Technician Headcount: Enter the total number of technicians required to safely complete the job. For multi-person tasks, note if specialized certifications are needed.
+
+Review and Publish: Click Save & Publish to push the task plan to the shift schedule board.
+
+Pre-Submission Checklist
+
+[ ] Correct work category selected
+
+[ ] Asset ID verified against site floor plan
+
+[ ] Safety precautions and required tools listed
+
+[ ] Realistic duration estimated
+
+[ ] Accurate technician headcount assigned
